@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #080808;
+    --card: #121212;
+    --border: #262626;
+    --accent-gold: #c5a059;
+    --accent-blue: #3b82f6;
+    --accent-cto: #10b981;
+    --text-dim: #888888;
+  }
+
+  body {
+    background-color: #080808;
+    color: #f3f4f6;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  /* Font utility classes */
+  .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .font-sans {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Elegant Dark Design Utilities */
+.bg-nexus-bg {
+  background-color: #080808;
+}
+
+.bg-nexus-card {
+  background-color: #121212;
+}
+
+.border-nexus {
+  border-color: #262626;
+}
+
+.text-gold {
+  color: #c5a059;
+}
+
+.bg-gold {
+  background-color: #c5a059;
+}
+
+.border-gold {
+  border-color: #c5a059;
+}
+
+.text-dim {
+  color: #888888;
+}
+
+/* Custom Scrollbar for Elegant Dark */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}

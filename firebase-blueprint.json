@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "Staff user profiles and roles",
+      "properties": {
+        "email": { "type": "string", "description": "Email address" },
+        "displayName": { "type": "string", "description": "Display name" },
+        "role": { "type": "string", "description": "Staff role: admin, founder, cto" },
+        "department": { "type": "string", "description": "Department name" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" },
+        "lastLogin": { "type": "string", "format": "date-time", "description": "Last login timestamp" },
+        "avatarUrl": { "type": "string", "description": "Avatar image URL" }
+      },
+      "required": ["email", "displayName", "role"]
+    },
+    "activityLogs": {
+      "title": "Activity Logs",
+      "description": "System activity logs across roles",
+      "properties": {
+        "userId": { "type": "string", "description": "User ID" },
+        "userName": { "type": "string", "description": "User display name" },
+        "userRole": { "type": "string", "description": "User role at action time" },
+        "action": { "type": "string", "description": "Action name" },
+        "category": { "type": "string", "description": "Category" },
+        "details": { "type": "string", "description": "Log details" },
+        "timestamp": { "type": "string", "format": "date-time", "description": "Event timestamp" }
+      },
+      "required": ["userId", "action", "timestamp"]
+    },
+    "systemConfigs": {
+      "title": "System Configurations",
+      "description": "CTO and Admin system settings",
+      "properties": {
+        "maintenanceMode": { "type": "boolean", "description": "System maintenance mode status" },
+        "apiRateLimit": { "type": "number", "description": "Requests per minute limit" },
+        "activeDeployRegion": { "type": "string", "description": "Current active region" },
+        "updatedBy": { "type": "string", "description": "User ID who updated" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Update timestamp" }
+      }
+    },
+    "companyMetrics": {
+      "title": "Company Metrics",
+      "description": "Founder executive KPIs and targets",
+      "properties": {
+        "mrr": { "type": "number", "description": "Monthly Recurring Revenue" },
+        "arr": { "type": "number", "description": "Annual Recurring Revenue" },
+        "activeUsers": { "type": "number", "description": "Active user count" },
+        "burnRate": { "type": "number", "description": "Monthly burn rate" },
+        "runwayMonths": { "type": "number", "description": "Runway in months" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Update timestamp" }
+      }
+    },
+    "announcements": {
+      "title": "Announcements",
+      "description": "Staff wide or role targeted announcements",
+      "properties": {
+        "title": { "type": "string", "description": "Announcement title" },
+        "content": { "type": "string", "description": "Announcement text" },
+        "authorName": { "type": "string", "description": "Author display name" },
+        "authorRole": { "type": "string", "description": "Author role" },
+        "targetRole": { "type": "string", "description": "All, Admin, Founder, CTO" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" }
+      }
+    }
+  }
+}

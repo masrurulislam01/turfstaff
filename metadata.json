@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Meadow",
+  "description": "Admin Control Center for Kinetic Meadow sports marketplace platform staff, featuring turf approvals, user management, booking refunds, payouts, disputes, promo CMS, and broadcasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
